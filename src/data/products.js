@@ -1,4 +1,3 @@
-
 const products = [
   {
     id: 1,
@@ -58,6 +57,18 @@ const products = [
     image: '/images/jamb-score-pack.png',
     paymentLink:
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20the%20JAMB%20Use%20of%20English%20Score%20Pack%20(%E2%82%A64%2C500%20%2F%20US%2412).%20Please%20send%20payment%20details.',
+    subscription: 'One-time',
+  },
+  {
+    id: 6,
+    name: 'Parts of Speech Made Easy — A Practical English Guide',
+    category: 'Digital Products',
+    description:
+      'A practical English guide by Betty Sunday covering nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and interjections — made easy for students, teachers and parents. Approx. £2 / US$2 / C$3 / A$3 / AED 8 outside Nigeria. Order on WhatsApp.',
+    price: 3000,
+    image: '/images/parts-of-speech-made-easy.png',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20Parts%20of%20Speech%20Made%20Easy%20(%E2%82%A63%2C000).%20Please%20send%20payment%20details.',
     subscription: 'One-time',
   },
 ]
