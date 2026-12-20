@@ -36,6 +36,18 @@ const products = [
     paymentLink: 'https://paystack.shop/pay/diaspora-classes',
     subscription: 'Monthly',
   },
+  {
+    id: 4,
+    name: 'Concord Mastery Pack (Workbook + Teacher Guide)',
+    category: 'Digital Products',
+    description:
+      'Master the 12 laws of concord: 12-page workbook with 75 practice questions, timed evaluation test and explained answer key, plus a teacher guide with lesson plan. For JAMB, WAEC, IELTS and diaspora learners. US$9 outside Nigeria — order on WhatsApp.',
+    price: 3500,
+    image: '/images/concord-mastery-pack.png',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20the%20Concord%20Mastery%20Pack%20(%E2%82%A63%2C500%20%2F%20US%249).%20Please%20send%20payment%20details.',
+    subscription: 'One-time',
+  },
 ]
 
 export default products
