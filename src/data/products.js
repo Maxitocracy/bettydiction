@@ -48,6 +48,18 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20the%20Concord%20Mastery%20Pack%20(%E2%82%A63%2C500%20%2F%20US%249).%20Please%20send%20payment%20details.',
     subscription: 'One-time',
   },
+  {
+    id: 5,
+    name: 'JAMB Use of English Score Pack',
+    category: 'Digital Products',
+    description:
+      '110 original practice questions across comprehension, cloze, lexis, idioms, concord, oral forms and summary, plus a 40-question timed mock, explained answers and a 6-week study plan. US$12 outside Nigeria — order on WhatsApp.',
+    price: 4500,
+    image: '/images/jamb-score-pack.png',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20the%20JAMB%20Use%20of%20English%20Score%20Pack%20(%E2%82%A64%2C500%20%2F%20US%2412).%20Please%20send%20payment%20details.',
+    subscription: 'One-time',
+  },
 ]
 
 export default products
