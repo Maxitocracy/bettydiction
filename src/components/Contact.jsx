@@ -65,9 +65,25 @@ function Contact() {
               </div>
 
               <div>
-                <h3 className="font-semibold text-[#172638]">Phone</h3>
+                <h3 className="font-semibold text-[#172638]">Call</h3>
                 <p className="mt-2 text-sm text-[#555555]">
-                  +2348038110031
+                  <a href="tel:+2348038110031" className="hover:text-[#C5A15B]">
+                    +234 803 811 0031
+                  </a>
+                </p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-[#172638]">WhatsApp</h3>
+                <p className="mt-2 text-sm text-[#555555]">
+                  <a
+                    href="https://wa.me/2348032320712"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#C5A15B]"
+                  >
+                    +234 803 232 0712
+                  </a>
                 </p>
               </div>
             </div>

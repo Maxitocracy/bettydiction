@@ -55,6 +55,11 @@ function Footer() {
                 </a>
               </li>
               <li>
+                <a href="#pricing" className="transition-colors hover:text-[#C5A15B]">
+                  Pricing &amp; Registration
+                </a>
+              </li>
+              <li>
                 <a href="#contact" className="transition-colors hover:text-[#C5A15B]">
                   Contact
                 </a>
@@ -70,7 +75,23 @@ function Footer() {
 
             <div className="mt-6 space-y-4 text-sm text-white/70">
               <p>Email: bettydiction@gmail.com</p>
-              <p>Phone: 08038110031</p>
+              <p>
+                Call:{' '}
+                <a href="tel:+2348038110031" className="transition-colors hover:text-[#C5A15B]">
+                  +234 803 811 0031
+                </a>
+              </p>
+              <p>
+                WhatsApp:{' '}
+                <a
+                  href="https://wa.me/2348032320712"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-[#C5A15B]"
+                >
+                  +234 803 232 0712
+                </a>
+              </p>
             </div>
           </div>
 

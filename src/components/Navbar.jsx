@@ -9,6 +9,7 @@ function Navbar() {
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
     { name: 'Shop', href: '#shop' },
+    { name: 'Pricing', href: '#pricing' },
     { name: 'Contact', href: '#contact' },
   ]
 
@@ -54,10 +55,10 @@ function Navbar() {
           ))}
 
           <a
-            href="#shop"
+            href="#pricing"
             className="rounded-md bg-[#172638] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#C5A15B]"
           >
-            Explore Shop
+            Register for Classes
           </a>
         </div>
 
@@ -89,11 +90,11 @@ function Navbar() {
             ))}
 
             <a
-              href="#shop"
+              href="#pricing"
               onClick={() => setIsOpen(false)}
               className="rounded-md bg-[#172638] px-5 py-3 text-center text-sm text-white"
             >
-              Explore Shop
+              Register for Classes
             </a>
           </div>
         </div>
