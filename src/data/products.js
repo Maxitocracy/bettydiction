@@ -41,12 +41,12 @@ const products = [
   },
   {
     id: 4,
-    name: 'Concord Mastery Pack (Workbook + Teacher Guide)',
+    name: "Concord Mastery Pack (Workbook + Teacher's Guide)",
     category: 'Digital Products',
     description:
-      'Master the 12 laws of concord: 12-page workbook with 75 practice questions, timed evaluation test and explained answer key, plus a teacher guide with lesson plan. For JAMB, WAEC, IELTS and diaspora learners. US$9 outside Nigeria — order on WhatsApp.',
+      "EXPANDED 189-page pack: master the 12 laws of concord with worked examples and activities for every law, 50 mixed revision questions, error correction, timed test and explained answers — plus a full teacher's guide with 12 lesson plans, classroom games and assessments. Real value for learners and teachers. ₦3,500 / US$9 outside Nigeria — order on WhatsApp, sent after payment.",
     price: 3500,
-    image: '/images/concord-mastery-pack.png',
+    image: '/images/concord-mastery-pack.jpg',
     paymentLink:
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20the%20Concord%20Mastery%20Pack%20(%E2%82%A63%2C500%20%2F%20US%249).%20Please%20send%20payment%20details.',
     subscription: 'One-time',
