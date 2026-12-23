@@ -142,6 +142,20 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%202%20English%20Studies%20Complete%20Lesson%20Plans%20(First%2C%20Second%20and%20Third%20Term).%20Thank%20you.',
     subscription: 'Free',
   },
+  {
+    id: 12,
+    name: 'SSS 3 English Studies Complete Lesson Plans (Free)',
+    category: 'Free Teacher Resources',
+    description:
+      'FREE download on request: detailed SSS 3 (Grade 12) English lesson plans for First and Second Term based on the updated curriculum, plus Third Term WAEC/NECO revision with model essays, comprehension and summary practice, oral-test revision and mock papers with answer keys. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/sss3-english-lesson-plans.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%203%20English%20Studies%20Complete%20Lesson%20Plans%20with%20WAEC%2FNECO%20revision.%20Thank%20you.',
+    subscription: 'Free',
+  },
 ]
 
 export default products
