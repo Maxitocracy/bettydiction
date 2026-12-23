@@ -184,6 +184,20 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%202%20Literature%20in%20English%20Complete%20Lesson%20Plans.%20Thank%20you.',
     subscription: 'Free',
   },
+  {
+    id: 15,
+    name: 'SSS 3 Literature in English Complete Lesson Plans (Free)',
+    category: 'Free Teacher Resources',
+    description:
+      'FREE download on request: detailed SSS 3 Literature in English lesson plans — Antony and Cleopatra act by act, unseen prose and poem, context questions, full revision of all prescribed drama, prose and poetry, original mocks with model answers and WAEC/NECO examination technique. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/sss3-literature-lesson-plans.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%203%20Literature%20in%20English%20Complete%20Lesson%20Plans.%20Thank%20you.',
+    subscription: 'Free',
+  },
 ]
 
 export default products
