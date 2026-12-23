@@ -7,6 +7,7 @@ const products = [
     description:
       'Prepare for your JAMB examinations with structured online lessons in English Language and Literature-in-English.',
     price: 50000,
+    buttonLabel: 'REGISTER',
     image:
       'https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800',
     paymentLink: 'https://paystack.shop/pay/jamb-english-literature',
@@ -19,6 +20,7 @@ const products = [
     description:
       'Improve your English communication and pronunciation skills through guided online lessons designed for adult learners.',
     price: 30000,
+    buttonLabel: 'REGISTER',
     image:
       'https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800',
     paymentLink: 'https://paystack.shop/pay/adult-english-lessons',
@@ -31,6 +33,7 @@ const products = [
     description:
       'Develop clearer pronunciation, confident speech and effective English communication through online classes.',
     price: 50000,
+    buttonLabel: 'REGISTER',
     image:
       'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800',
     paymentLink: 'https://paystack.shop/pay/diaspora-classes',
