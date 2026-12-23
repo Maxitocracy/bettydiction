@@ -100,6 +100,20 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20JSS%202%20English%20Studies%20Complete%20Lesson%20Plans%20(First%2C%20Second%20and%20Third%20Term).%20Thank%20you.',
     subscription: 'Free',
   },
+  {
+    id: 9,
+    name: 'JSS 3 English Studies Complete Lesson Plans (Free)',
+    category: 'Free Teacher Resources',
+    description:
+      'FREE download on request: detailed JSS 3 (Grade 9) English lesson plans for First, Second and Third Term based on the updated curriculum — Speech Work, Grammar, Reading & Comprehension, Composition and Literature, with evaluation questions, model essays and structured BECE revision in Third Term. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/jss3-english-lesson-plans.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20JSS%203%20English%20Studies%20Complete%20Lesson%20Plans%20(First%2C%20Second%20and%20Third%20Term).%20Thank%20you.',
+    subscription: 'Free',
+  },
 ]
 
 export default products
