@@ -53,7 +53,7 @@ const products = [
   },
   {
     id: 5,
-    name: 'JAMB Use of English Score Pack — Expanded Edition',
+    name: 'JAMB Use of English Score Pack and Past-Question Practice',
     category: 'Digital Products',
     description:
       'EXPANDED: 420 original JAMB-style practice questions with explained answers — comprehension, cloze, lexis and structure, idioms, oral forms, two full 60-question timed mocks and a 6-week study plan. ₦4,500 / US$12 outside Nigeria — order on WhatsApp, sent to you after payment.',
