@@ -156,6 +156,20 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%203%20English%20Studies%20Complete%20Lesson%20Plans%20with%20WAEC%2FNECO%20revision.%20Thank%20you.',
     subscription: 'Free',
   },
+  {
+    id: 13,
+    name: 'SSS 1 Literature in English Complete Lesson Plans (Free)',
+    category: 'Free Teacher Resources',
+    description:
+      'FREE download on request: detailed SSS 1 Literature in English lesson plans for First, Second and Third Term based on the updated curriculum — literary appreciation and devices, Antony and Cleopatra, African and non-African drama, prose and poetry, with detailed explanations, evaluation questions, answers and essay marking guides. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/sss1-literature-lesson-plans.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%201%20Literature%20in%20English%20Complete%20Lesson%20Plans.%20Thank%20you.',
+    subscription: 'Free',
+  },
 ]
 
 export default products
