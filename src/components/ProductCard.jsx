@@ -34,7 +34,9 @@ function ProductCard({ product }) {
         {/* Product Price */}
         <div className="flex items-baseline gap-2 whitespace-nowrap">
           <span className="text-2xl font-bold text-[#172638]">
-            ₦{product.price.toLocaleString('en-NG')}
+            {product.priceLabel
+              ? product.priceLabel
+              : `₦${product.price.toLocaleString('en-NG')}`}
           </span>
 
           {product.subscription === 'Monthly' && (
@@ -58,7 +60,7 @@ function ProductCard({ product }) {
             rel="noopener noreferrer"
             className="w-full rounded-md bg-[#172638] px-5 py-3 text-center text-sm font-medium text-white transition-colors hover:bg-[#C5A15B] sm:w-auto"
           >
-            Purchase Resource →
+            {product.buttonLabel ? product.buttonLabel : 'Purchase Resource →'}
           </a>
         ) : (
           <button
