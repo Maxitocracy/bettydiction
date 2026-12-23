@@ -201,6 +201,20 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%203%20Literature%20in%20English%20Complete%20Lesson%20Plans.%20Thank%20you.',
     subscription: 'Free',
   },
+  {
+    id: 16,
+    name: 'WAEC English Practice Questions — Papers 1, 2 & 3 with Answers (Free)',
+    category: 'Past Questions & Practice',
+    description:
+      'FREE download on request: original WAEC-style English practice questions for May/June and Nov/Dec — Paper 1 (objective), Paper 2 (essay, comprehension and summary) and Paper 3 (Test of Orals), two complete sittings with full answers and explanations. Original practice written for BettyDiction Academy, not WAEC past questions. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/waec-english-practice-questions.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20WAEC%20English%20Practice%20Questions%20Papers%201%2C%202%20and%203%20with%20Answers.%20Thank%20you.',
+    subscription: 'Free',
+  },
 ]
 
 export default products
