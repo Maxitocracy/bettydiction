@@ -128,6 +128,20 @@ const products = [
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%201%20English%20Studies%20Complete%20Lesson%20Plans%20(First%2C%20Second%20and%20Third%20Term).%20Thank%20you.',
     subscription: 'Free',
   },
+  {
+    id: 11,
+    name: 'SSS 2 English Studies Complete Lesson Plans (Free)',
+    category: 'Free Teacher Resources',
+    description:
+      'FREE download on request: detailed SSS 2 (Grade 11) English lesson plans for First, Second and Third Term based on the updated curriculum — Grammar, Oral English, Summary, Vocabulary (including Words of the Week), Comprehension and Writing, with evaluation questions and model essays, letters, articles and speeches. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/sss2-english-lesson-plans.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20SSS%202%20English%20Studies%20Complete%20Lesson%20Plans%20(First%2C%20Second%20and%20Third%20Term).%20Thank%20you.',
+    subscription: 'Free',
+  },
 ]
 
 export default products
