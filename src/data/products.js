@@ -1,3 +1,4 @@
+
 const products = [
   {
     id: 1,
@@ -70,6 +71,20 @@ const products = [
     paymentLink:
       'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20I%20want%20to%20buy%20Parts%20of%20Speech%20Made%20Easy%20(%E2%82%A63%2C000).%20Please%20send%20payment%20details.',
     subscription: 'One-time',
+  },
+  {
+    id: 7,
+    name: 'JSS 1 English Studies Complete Lesson Plans (Free)',
+    category: 'Free Teacher Resources',
+    description:
+      'FREE download on request: detailed JSS 1 (Grade 7) English lesson plans for First, Second and Third Term based on the updated curriculum — Speech Work, Grammar, Reading & Comprehension, Composition and Literature, with evaluation questions and model essays. Tap Request Free Download and we will send it to you on WhatsApp.',
+    price: 0,
+    priceLabel: 'FREE',
+    buttonLabel: 'Request Free Download →',
+    image: '/images/jss1-english-lesson-plans.jpg',
+    paymentLink:
+      'https://wa.me/2348032320712?text=Hello%20BettyDiction%20Academy%2C%20please%20send%20me%20the%20FREE%20JSS%201%20English%20Studies%20Complete%20Lesson%20Plans%20(First%2C%20Second%20and%20Third%20Term).%20Thank%20you.',
+    subscription: 'Free',
   },
 ]
 
